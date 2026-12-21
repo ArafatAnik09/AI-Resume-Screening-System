@@ -1,0 +1,14 @@
+Card ID: US-01
+
+Title: User Registration
+
+Description:
+As a job seeker, I want to register an account
+so that I can access the resume screening system.
+
+Acceptance Criteria:
+1. User can enter their name.
+2. User can enter a valid email.
+3. User can create a password.
+4. System validates the information.
+5. User can successfully register.
